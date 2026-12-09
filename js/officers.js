@@ -73,12 +73,12 @@ const officersData = [
         achievements: []
     },
     {
-        name: "Calvin K.",
+        name: "Calvin Kanda",
         title: "Junior Manager",
         grade: "Sophomore",
         image: "assets/ProfilePics/Calvin.webp",
-        bio: "Hi! I enjoy using computer science to solve small, everyday problems; I also like competitive programing. Outside of CS, I enjoy listening to music, biking, reading, and playing tennis. (Check out <a href=\"https://lunaedu.net\" target=\"_blank\">Łuna</a>!)",
-        favText: "Web Development, Python",
+        bio: "I enjoy using computer science and competitive programming to solve everyday problems. I also enjoy listening to music, biking, reading, and tennis. (Check out <a href=\"https://lunaedu.net\" target=\"_blank\">Łuna</a>!)",
+        favText: "Web Development, Data Structures",
         achievements: ["USACO Silver", "LM CodeQuest Nov. 2nd Place"]
     },
     {
