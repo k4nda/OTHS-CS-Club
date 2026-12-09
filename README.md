@@ -1,2 +1,2 @@
 # CS-Club-Website
-deployed on vercel
+deployed on ~~vercel~~ github pages
